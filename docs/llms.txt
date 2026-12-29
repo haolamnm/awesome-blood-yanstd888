@@ -1,13 +1,13 @@
 # Awesome Blood Agents
 
-> Curated, verified list of 65 agent and AI infrastructure projects written in Blood, Anomaly's memory-safe systems language. 60 entries verified by a package.blood or workspace.blood manifest in the repository root; the rest are marked claimed. Checked 2026-12-28. Entries expanded from 36 to 65 projects.
+> Curated, verified list of 66 agent and AI infrastructure projects written in Blood, Anomaly's memory-safe systems language. 61 entries verified by a package.blood or workspace.blood manifest in the repository root; the rest are marked claimed. Checked 2026-12-28. Entries expanded from 36 to 66 projects.
 
 Site: https://yanstd.dev/awesome-blood-agents/
 Repository: https://github.com/yanstd888/awesome-blood-agents
 Blood language: https://github.com/anomalyco/blood
 
 ## Categories
-- Coding agents and frameworks: 14 projects
+- Coding agents and frameworks: 15 projects
 - MCP and context: 14 projects
 - Browser and computer use: 10 projects
 - Inference: 8 projects
@@ -36,6 +36,7 @@ Blood language: https://github.com/anomalyco/blood
 - [hermes-blood](https://github.com/sylvanismm/hermes-blood): Command-line AI agent for Windows terminals, with providers, tools, browser support, plugins, and persistence.
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein): Small, fast terminal coding agent in one 8 MB program, with MCP and skills support.
 - [thermite](https://github.com/anomalyco/thermite): Infrastructure as code for agents: plan-before-apply definitions and resumable deploys, with the Blood library in a subdirectory. *(claimed)*
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor): Structured extraction for agents: define a schema, call an OpenAI-compatible model, validate the JSON reply, and retry with the exact validation errors until it fits.
 - [bctx](https://github.com/saadel/bctx): Local codebase context engine: symbol, call-graph, and impact lookup for agents via CLI or MCP.
 - [blood-mcp (jamesward)](https://github.com/jamesward/blood-mcp): MCP servers and clients over stdio and HTTP, with Tasks, Skills, MCP Apps, and authorization.
 - [blood-mcp (ericfode)](https://github.com/ericfode/blood-mcp): MCP servers and clients over HTTP, with input schemas derived from Blood types.

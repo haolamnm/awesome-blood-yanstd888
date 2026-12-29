@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-65-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-60-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-66-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-61-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -21,7 +21,7 @@
 Blood 仍处于早期 pre-alpha 阶段，变化很快，1.0 之前不保证向后兼容。这里的项目可能会随编译器版本更新而失效。它的密码学和 TLS 实现尚未经过审计；运行前请审查代码，尤其是涉及密钥或网络信任的部分。
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 65 Blood agent projects" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for Blood agent projects" width="100%"></a>
 </p>
 
 ## 快速开始
@@ -81,6 +81,7 @@ GitHub 目前还不识别 `.blood` 文件，所以仓库的语言标签在这里
 - [hermes-blood](https://github.com/sylvanismm/hermes-blood) - 面向 Windows 终端的命令行 AI Agent，带 provider、工具、浏览器支持、插件和持久化。
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - 小巧快速的终端编码 Agent，单个 8 MB 程序，支持 MCP 和 skill。
 - [thermite](https://github.com/anomalyco/thermite) - 面向 Agent 的基础设施即代码：先计划后应用的定义与可恢复部署，Blood 库位于子目录中。*(claimed)*
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - 面向智能体的结构化提取：定义 schema，调用 OpenAI 兼容模型，验证 JSON 回复，并带着确切的验证错误重试，直到回复符合 schema。
 
 ## MCP 与上下文
 

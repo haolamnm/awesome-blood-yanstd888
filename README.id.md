@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-65-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-60-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-66-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-61-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -21,7 +21,7 @@ Daftar terkurasi infrastruktur agen dan AI yang ditulis dengan [Blood](https://g
 Blood masih early pre-alpha. Bahasanya berubah cepat, tanpa kompatibilitas mundur sebelum 1.0. Proyek di sini bisa rusak di antara rilis compiler. Kriptografi dan TLS-nya belum diaudit; periksa kodenya sebelum menjalankan, terutama yang menyentuh kunci atau kepercayaan jaringan.
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Situs Awesome Blood Agents: kartu yang bisa dicari untuk 65 proyek agen Blood" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Situs Awesome Blood Agents: kartu yang bisa dicari untuk proyek agen Blood" width="100%"></a>
 </p>
 
 ## Mulai cepat
@@ -82,6 +82,7 @@ Star dan aktivitas berubah setiap hari di ekosistem semuda ini, jadi tidak dicet
 - [hermes-blood](https://github.com/sylvanismm/hermes-blood) - Agen AI baris perintah untuk terminal Windows, dengan provider, tools, dukungan browser, plugin, dan persistensi.
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - Agen coding terminal kecil dan cepat dalam satu program 8 MB, dengan dukungan MCP dan skill.
 - [thermite](https://github.com/anomalyco/thermite) - Infrastructure as code untuk agen: definisi plan-before-apply dan deploy yang bisa dilanjutkan, dengan library Blood di subdirektori. *(diklaim)*
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Ekstraksi terstruktur untuk agen: tentukan schema, panggil model yang kompatibel dengan OpenAI, validasi balasan JSON, dan coba lagi dengan error validasi yang tepat sampai sesuai.
 
 ## MCP dan konteks
 

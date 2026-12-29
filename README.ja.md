@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-65-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-60-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-66-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-61-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -21,7 +21,7 @@ Anomaly のメモリセーフなシステム言語 [Blood](https://github.com/an
 Blood は初期のプレアルファです。変化が速く、1.0 までは後方互換性がありません。ここに載っているプロジェクトがコンパイラのリリースごとに壊れることも想定してください。暗号と TLS は未監査です。実行前にコードを確認してください。特に鍵やネットワークの信頼に関わるものは注意が必要です。
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 65 Blood agent projects" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for Blood agent projects" width="100%"></a>
 </p>
 
 ## クイックスタート
@@ -81,6 +81,7 @@ GitHub はまだ `.blood` ファイルを認識しないため、リポジトリ
 - [hermes-blood](https://github.com/sylvanismm/hermes-blood) - プロバイダ、ツール、ブラウザサポート、プラグイン、永続化を備えた Windows ターミナル向けコマンドライン AI エージェント。
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - MCP とスキルをサポートする、8 MB の単一プログラムによる小型高速ターミナルコーディングエージェント。
 - [thermite](https://github.com/anomalyco/thermite) - エージェント向け Infrastructure as Code。適用前計画の定義と再開可能なデプロイ。Blood ライブラリはサブディレクトリにあります。*(claimed)*
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - エージェント向けの構造化抽出：スキーマを定義し、OpenAI 互換モデルを呼び出し、JSON 応答を検証し、正確な検証エラーを添えて適合するまで再試行します。
 
 ## MCP とコンテキスト
 

@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-65-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-60-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-66-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-61-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -21,7 +21,7 @@ Uma lista curada de infraestrutura para agentes e IA escrita em [Blood](https://
 Blood está em pré-alfa inicial. Muda rápido, sem compatibilidade retroativa antes da versão 1.0. Espere que os projetos aqui quebrem entre lançamentos do compilador. Sua criptografia e seu TLS não foram auditados; revise o código antes de executá-lo, especialmente qualquer coisa que toque chaves ou confiança de rede.
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Site Awesome Blood Agents: cartões pesquisáveis de 65 projetos de agentes em Blood" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Site Awesome Blood Agents: cartões pesquisáveis de projetos de agentes em Blood" width="100%"></a>
 </p>
 
 ## Início rápido
@@ -81,6 +81,7 @@ Estrelas e atividade mudam todos os dias em um ecossistema tão jovem, por isso 
 - [hermes-blood](https://github.com/sylvanismm/hermes-blood) - Agente de IA de linha de comando para terminais Windows, com provedores, ferramentas, suporte a navegador, plugins e persistência.
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - Agente de programação pequeno e rápido para terminal em um único programa de 8 MB, com suporte a MCP e skills.
 - [thermite](https://github.com/anomalyco/thermite) - Infraestrutura como código para agentes: definições com plano antes da aplicação e deploys retomáveis, com a biblioteca Blood em um subdiretório. *(declarado)*
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Extração estruturada para agentes: defina um schema, chame um modelo compatível com OpenAI, valide a resposta JSON e tente novamente com os erros exatos de validação até ela se encaixar.
 
 ## MCP e contexto
 

@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-65-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-60-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-66-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-61-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -21,7 +21,7 @@
 Blood अभी early pre-alpha है। यह तेज़ी से बदलती है, और 1.0 से पहले backward compatibility नहीं है। यहाँ के प्रोजेक्ट compiler रिलीज़ के बीच टूट सकते हैं, यह मानकर चलें। इसकी cryptography और TLS का ऑडिट नहीं हुआ है; कोड चलाने से पहले उसे जाँच लें, ख़ासकर वह कोड जो keys या network trust को छूता है।
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 65 Blood agent projects" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for Blood agent projects" width="100%"></a>
 </p>
 
 ## त्वरित शुरुआत
@@ -81,6 +81,7 @@ GitHub अभी `.blood` फ़ाइलों को नहीं पहचा
 - [hermes-blood](https://github.com/sylvanismm/hermes-blood) - Windows terminals के लिए command-line AI एजेंट, providers, tools, browser support, plugins और persistence के साथ।
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - एक 8 MB program में छोटा, तेज़ terminal कोडिंग एजेंट, MCP और skills support के साथ।
 - [thermite](https://github.com/anomalyco/thermite) - एजेंटों के लिए infrastructure as code: plan-before-apply definitions और resumable deploys, Blood library एक subdirectory में। *(दावा किया गया)*
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - एजेंटों के लिए structured extraction: schema परिभाषित करें, OpenAI-compatible model को call करें, JSON reply को validate करें, और exact validation errors के साथ तब तक retry करें जब तक वह fit न हो जाए।
 
 ## MCP और context
 
